@@ -2,7 +2,8 @@
 
 Introductory HTML and PHP exercises from `HTML_Laps`, preserved in `exercises/html-php/`.
 
-- `page01A.html`–`page01D.html`: text structure, lists, links and tables.
+- `page01A.html`–`page01C.html`: POST and GET form examples with a local `process.php` handler.
+- `page01D.html`: HTML tables.
 - `php02A.php`: strings, type conversion and arithmetic-error demonstrations.
 - `php02B.php`: floating-point arithmetic and comparisons.
 - `php02C.php`: scalar types and casting.
@@ -17,10 +18,10 @@ sh test.sh
 php -S 127.0.0.1:8000 -t exercises/html-php
 ```
 
-Open http://127.0.0.1:8000/page01A.html or a PHP filename. Stop the server with Ctrl-C.
+Open http://127.0.0.1:8000/page01A.html or a PHP filename. Use a made-up ID such as `demo-user` in the first form. The local PHP handler displays the method and submitted fields as JSON. Stop the server with Ctrl-C.
 
-The checks lint all four PHP files and execute B, C and D. Exercise A intentionally divides by zero; modern PHP raises `DivisionByZeroError` and stops that page. It is preserved as an arithmetic-error exercise, not silently treated as a passing runtime example. PHP versions can differ in their string-increment and comparison behavior.
+The checks lint the PHP files and execute exercises B, C and D. `php02A.php` intentionally divides by zero, so modern PHP raises `DivisionByZeroError` and stops that exercise. PHP versions can differ in their string increment and comparison behavior.
 
-`MathLibraryExample.java` lives in the companion `java-programming` collection's `exercises/math-library/`; its compiled `.class` file was excluded as generated output. No HTML/PHP source has been rewritten. Original examples retain their original literal names and identifiers.
+`MathLibraryExample.java` lives in the companion `java-programming` collection's `exercises/math-library/`. The active form examples were adapted to use a local handler in place of the historical teaching service.
 
 See [provenance](PROVENANCE.md) and [file mapping](PROVENANCE.json) for original source commits and hashes. No replacement license has been added.

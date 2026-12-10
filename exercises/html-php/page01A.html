@@ -6,9 +6,10 @@
   <body>
     <h1>HTML Forms</h1>
 
-    <form method='post' action='https://cgi.csc.liv.ac.uk/~ullrich/COMP284/examples/process.php'>
+    <p>Use a made-up ID to try this local POST example.</p>
+    <form method='post' action='process.php'>
       <input type='hidden' name='role' value='student'>
-      <label>User ID: <input type='text' name='id'></label>
+      <label>Sample user ID: <input type='text' name='id' placeholder='demo-user' maxlength='80'></label>
       <input type='submit'>
     </form>
   </body>
